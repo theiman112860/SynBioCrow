@@ -8,7 +8,7 @@
 1. **Operational engine execution:** `SynBioCrow_AUTONOMOUS_MASTER.ipynb` + matching `SynBioCrow_AUTONOMOUS_MASTER_SOURCE.zip` (the established six-native-engine baseline). Preserve this functioning controller; ChemEnzy remote access was subsequently restored via the mirror.
 2. **Current scientific integration:** `SynBioCrow_AUTONOMOUS_MASTER_V2_2.ipynb` + matching `SynBioCrow_AUTONOMOUS_MASTER_V2_2_SOURCE.zip`. This is the **current recommended downstream integration stage**, **not** a fully integrated replacement for the operational execution notebook.
 
-**Important:** The V2.2 notebook and SOURCE ZIP were supplied as conversation artifacts and have **not** been committed as binaries to this repository by this documentation change. Locate and archive the exact artifacts using the checksums below before relying on GitHub alone for recovery. Do not represent this documentation-only PR as a fully reproducible source release.
+**Published candidate release:** [synbiocrow-master-v2.2-candidate.1](https://github.com/theiman112860/SynBioCrow/releases/tag/synbiocrow-master-v2.2-candidate.1) (published 2026-11-30; pre-release). All three exact assets are attached and GitHub's SHA-256 asset digests match the manifest below. The notebook and SOURCE ZIP are **release assets**, not committed source-tree files. The release tag currently resolves to commit `e2b5b6dc783c2c44b45365a5df424df95fad6704` (`develop/2.4` snapshot), **not** this documentation branch; use the release assets and this canonical pointer for the V2.2 integration baseline.
 
 ## Frozen evidence and checksums
 
@@ -48,10 +48,10 @@ Latest uploaded run: `SynBioCrow_MASTER_V2_2_ALL_OUTPUTS.zip`, with `summary.jso
 
 ## Next acceptance gates
 
-- Commit or otherwise durably archive the **exact** V2.2 notebook, SOURCE ZIP, and run evidence; verify checksums on readback.
+- **DONE (GitHub asset metadata):** all three exact V2.2 artifacts published as pre-release assets; GitHub reports the expected SHA-256 values. **Still useful:** perform an independent download-and-hash readback before any future promotion.
 - Link the established operational controller to the scientific integration stage without changing six working engine implementations.
 - Add deterministic replay and cache invalidation tests for identical input hashes; test interrupted resume and failures.
 - Verify ChemEnzy route direction, cofactor-aware balance, and target connectivity; then proceed to enzyme/host/construct evidence.
-- Only after these gates pass, promote a tagged, immutable, reproducible release.
+- Candidate pre-release is published; only after these gates pass promote a separately tagged scientifically qualified release. The current candidate release is **not marked immutable** by GitHub.
 
 **Promotion rule:** This document is a recommendation pointer, not an authorization to overwrite the frozen seven-engine baseline or to certify scientific pathways.

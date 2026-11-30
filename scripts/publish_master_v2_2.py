@@ -48,7 +48,7 @@ def main():
            "See CURRENT_RECOMMENDED_BASELINE.md and issue #12.")
     url=run("gh","release","create",TAG,*paths,"--repo",REPO,
             "--target",TARGET,"--title","SynBioCrow Master V2.2 — Recommended Candidate Integration Baseline",
-            "--notes",notes,"--prerelease","--verify-tag")
+            "--notes",notes,"--prerelease")
     print("CREATED",url)
     # Download from GitHub to a new folder and independently verify readback.
     dest=a.assets_dir/"github_release_readback"

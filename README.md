@@ -1,3 +1,11 @@
+## Current recommended scientific-integration starting point (candidate)
+
+**[SynBioCrow Master V2.2 candidate.1 release](https://github.com/theiman112860/SynBioCrow/releases/tag/synbiocrow-master-v2.2-candidate.1)** contains the exact versioned Colab notebook, SOURCE ZIP, and ALL_OUTPUTS evidence archive (GitHub SHA-256 digests verified). This is a **downstream integration baseline**, not a replacement for the working operational engine controller, not the SynBioCrow 2.3 production release, and **not scientific pathway certification**.
+
+Before changing controllers or creating notebooks, read [CURRENT_RECOMMENDED_BASELINE.md](CURRENT_RECOMMENDED_BASELINE.md) for artifact hashes, current status, anti-reinvention policy, frozen evidence, and remaining acceptance gates. Preserve all working engines and reuse cached outputs; develop only on isolated branches.
+
+---
+
 # SynBioCrow 2.3.0 release candidate
 
 **SynBioCrow** is a computational synthetic-biology design framework for moving from a target molecule to evidence-aware biosynthetic pathway Candidates and provenance-backed DNA construct Candidates.

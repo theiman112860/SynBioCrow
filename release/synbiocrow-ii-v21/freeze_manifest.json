@@ -1,0 +1,71 @@
+{
+  "evidence_archives": [
+    {
+      "archive_member": "evidence/V15/SynBioCrow_V15_FROZEN_BENCHMARK_ALL_OUTPUTS.zip",
+      "bytes": 1866445,
+      "immediate_nested_manifests_verified": 6,
+      "outer_members_verified": 35,
+      "release": "V15",
+      "sha256": "639e3fa3b40d33256b7f3d595eb9e4fcbeaf9241843973a68e5940df1a22e64a"
+    },
+    {
+      "archive_member": "evidence/V16/SynBioCrow_V16_RETRIEVAL_AND_HOLDOUT_ALL_OUTPUTS.zip",
+      "bytes": 3712726,
+      "immediate_nested_manifests_verified": 10,
+      "outer_members_verified": 54,
+      "release": "V16",
+      "sha256": "f2683a3f07ba8806b7b0ed34edee2a1831b90df787020921ab8375f78ee6ff2b"
+    },
+    {
+      "archive_member": "evidence/V17/SynBioCrow_V17_SCIENTIFIC_VALIDATION_ALL_OUTPUTS.zip",
+      "bytes": 5788406,
+      "immediate_nested_manifests_verified": 13,
+      "outer_members_verified": 69,
+      "release": "V17",
+      "sha256": "9972ea71f19430de227360f51c344cfa70eab1fff10ff5d7b5e45db8369f6630"
+    },
+    {
+      "archive_member": "evidence/V18/SynBioCrow_V18_ALL_OUTPUTS.zip",
+      "bytes": 21498350,
+      "immediate_nested_manifests_verified": 7,
+      "outer_members_verified": 49,
+      "release": "V18",
+      "sha256": "58d59c3d1087c73ff3d68eb1f1b51f1277def9f1176e5d89b82ebd1fb2b1b38b"
+    },
+    {
+      "archive_member": "evidence/V19/SynBioCrow_V19_ALL_OUTPUTS.zip",
+      "bytes": 5656824,
+      "immediate_nested_manifests_verified": 3,
+      "outer_members_verified": 33,
+      "release": "V19",
+      "sha256": "cbf21d275a2fe03fc10d2a7a7d945433620d7f3b978a340827adbfa03087d2f5"
+    },
+    {
+      "archive_member": "evidence/V20/SynBioCrow_V20_ALL_OUTPUTS.zip",
+      "bytes": 22247390,
+      "immediate_nested_manifests_verified": 6,
+      "outer_members_verified": 41,
+      "release": "V20",
+      "sha256": "3693d86c0b8a7eb1d7da8c44e67218c40e0f09ad5ed8ea608a83abec0006d2b5"
+    }
+  ],
+  "frozen_source_members": 398,
+  "notebook": {
+    "bytes": 44435,
+    "file": "SynBioCrow_MASTER_NATIVE_EVIDENCE_V20.ipynb",
+    "sha256": "9c35199af4990120fdded7917f77c88207b699fa3a3fd415b13c99a3361a454d"
+  },
+  "regressions": {
+    "passed": 94,
+    "skipped": 1
+  },
+  "release": "SynBioCrow II V21",
+  "scientific_baseline": "V20 final checkpoint-repair release",
+  "scientific_workloads_rerun_for_freeze": false,
+  "source": {
+    "bytes": 10473196,
+    "file": "SynBioCrow_MASTER_NATIVE_EVIDENCE_SOURCE_V20.zip",
+    "sha256": "74bac6e6787dddc310edd6b6470e1e6adfe3995e6e917aa503ea1a96c917088c"
+  },
+  "tag": "synbiocrow-ii-v21"
+}

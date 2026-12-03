@@ -1,0 +1,10 @@
+{
+  "title": "SynBioCrow II V21 publication freeze",
+  "creators": [{"name": "Heiman, Thomas J."}],
+  "version": "V21",
+  "publication_date": "2026-12-03",
+  "upload_type": "software",
+  "description": "Publication freeze of the final V20 validation master and checksum-verified V15–V20 benchmark evidence, software limitations, original protocols and reproducibility instructions.",
+  "keywords": ["biochemical evidence", "retrosynthesis", "metabolic modeling", "reproducibility"],
+  "related_identifiers": [{"identifier": "https://github.com/theiman112860/SynBioCrow", "relation": "isSupplementTo", "scheme": "url"}]
+}

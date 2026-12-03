@@ -1,0 +1,4 @@
+target,scope,observation,experimentally_attributed_links,new_pathway_certifications
+L-threonine,established native reference segment,NATIVE_REFERENCE_SEGMENT_VERIFIED,2,0
+orotate,established literature control,COMPOUND_STRUCTURE_UNAVAILABLE,0,0
+vanillate,fresh discovery plus checkpoint qualification,REFERENCE_SEARCH_EXECUTED,2,0

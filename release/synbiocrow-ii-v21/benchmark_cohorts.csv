@@ -1,0 +1,4 @@
+release,cohort,registered_cases,completed,reference_agreement,false_qualifications_observed,registered_negative_controls
+V15,original frozen benchmark,5,4,3,0,2
+V16,original frozen benchmark,9,9,8,0,2
+V17,original frozen benchmark,12,12,12,0,4

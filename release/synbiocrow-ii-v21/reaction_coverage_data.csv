@@ -1,0 +1,4 @@
+release,case,evidence_mode,best_engine,best_engine_edges,integrated_edges,edge_gain,best_engine_balanced_routes,integrated_balanced_routes,routes_requiring_multiple_engines,enumeration_cap_hit,exact_rhea_edges,certified_new_pathways,retropath2_raw_rows,retropath2_exact_target_rows
+V19,erythritol,VERIFIED_ARCHIVAL_REANALYSIS,DORAnet,121,136,15,145,143,0,True,0,0,715,0
+V19,xylitol,SAME_RUN_FRESH_ENGINE_OUTPUTS,DORAnet,187,209,22,216,219,0,True,0,0,1084,0
+V20,vanillate,SAME_RUN_FRESH_ENGINE_OUTPUTS,DORAnet,73,74,1,0,0,0,False,0,0,907,0

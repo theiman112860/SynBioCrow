@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the SynBioCrow II V21 publication freeze and the checksum-verified evidence archive."
+title: "SynBioCrow II"
+type: software
+version: "V21"
+date-released: 2026-12-03
+authors:
+  - family-names: Heiman
+    given-names: Thomas J.
+repository-code: "https://github.com/theiman112860/SynBioCrow"

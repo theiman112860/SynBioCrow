@@ -116,3 +116,14 @@ Current 2.2.0 DOI: **10.5281/zenodo.23027052**
 Please cite:
 
 **Heiman, Thomas J. (2026). SynBioCrow 2.2.0: computational synthetic-biology pathway and construct design framework. Zenodo. https://doi.org/10.5281/zenodo.23027052**
+
+## SynBioCrow II — V21 scientific release
+
+The frozen SynBioCrow II scientific release and its public reproducibility materials are available separately from the historical 2.2.0 release described above.
+
+- [Frozen V21 scientific release (commit 33b5a655b6a4290817a12c60059f14c1882219c0)](https://github.com/theiman112860/SynBioCrow/tree/33b5a655b6a4290817a12c60059f14c1882219c0/release/synbiocrow-ii-v21)
+- [Zenodo reproducibility dataset (DOI: 10.5281/zenodo.24866377)](https://doi.org/10.5281/zenodo.24866377)
+
+Suggested dataset citation: Heiman, Thomas J. (2026). *SynBioCrow II: From Retrosynthetic Pathway Prediction to Autonomous Scientific Investigation — Reproducibility Materials*. Zenodo. https://doi.org/10.5281/zenodo.24866377
+
+The dataset supplements the frozen scientific release; this documentation link does not change its code, results, or certification status.
